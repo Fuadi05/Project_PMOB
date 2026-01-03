@@ -2,4 +2,50 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+
+    <!-- Primary Colors -->
+    <color name="primary_green">#16A34A</color>
+    <color name="primary_green_light">#22C55E</color>
+    <color name="primary_green_dark">#15803D</color>
+
+
+    <!-- Background Colors -->
+    <color name="background_light">#F5F5F5</color>
+    <color name="card_background">#FFFFFF</color>
+
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+
+
+    <!-- Category Colors -->
+    <color name="organic_bg">#DCFCE7</color>
+    <color name="organic_text">#16A34A</color>
+    <color name="organic_text_dark">#166534</color>
+
+
+    <color name="inorganic_bg">#DBEAFE</color>
+    <color name="inorganic_text">#2563EB</color>
+    <color name="inorganic_text_dark">#1E40AF</color>
+
+
+    <color name="b3_bg">#FEE2E2</color>
+    <color name="b3_text">#DC2626</color>
+    <color name="b3_text_dark">#991B1B</color>
+
+
+    <!-- Icon Colors -->
+    <color name="icon_camera">#22C55E</color>
+    <color name="icon_book">#3B82F6</color>
+    <color name="icon_bell">#F59E0B</color>
+    <color name="icon_dashboard">#EF4444</color>
+
+
+
+
 </resources>
+
+
+

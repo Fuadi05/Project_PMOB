@@ -4,6 +4,9 @@
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
     <uses-feature
         android:name="android.hardware.camera"
         android:required="false" />
@@ -17,19 +20,36 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.ProjekPmob1">
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyBpf6R0DEO6IiYNwa2qwJgsu8NjEnxDO6Y" />
+
+        <!-- Login Activity as Launcher with Splash Screen Theme -->
         <activity
-            android:name=".MainActivity"
-            android:exported="true">
+            android:name=".LoginActivity"
+            android:exported="true"
+            android:theme="@style/Theme.App.Starting">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity android:name=".ReportWasteActivity" />
-        <activity android:name=".PanduanPilahActivity" />
-        <activity android:name=".JadwalAngkutActivity" />
-        <activity android:name=".DashboardActivity" />
+
+        <!-- Register Activity -->
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false"/>
+
+        <!-- Main Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"/>
+
+        <activity android:name=".ReportWasteActivity" android:exported="false"/>
+        <activity android:name=".PanduanPilahActivity" android:exported="false"/>
+        <activity android:name=".JadwalAngkutActivity" android:exported="false"/>
+        <activity android:name=".DashboardActivity" android:exported="false"/>
     </application>
 
 </manifest>

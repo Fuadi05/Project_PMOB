@@ -1,7 +1,9 @@
 package com.smartwaste.projekpmob1
 
+
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
+
 
 class JadwalAngkutActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -9,3 +11,4 @@ class JadwalAngkutActivity : AppCompatActivity() {
         setContentView(R.layout.activity_jadwal_angkut)
     }
 }
+
